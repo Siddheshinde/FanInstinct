@@ -1,0 +1,70 @@
+
+> faninstinct@0.3.0 test
+> node --experimental-strip-types --test tests/*.test.ts tests/*.test.mjs
+
+✔ reject invalid cursor and oversized opinion (1.941342ms)
+✔ server ignores client supplied facts and future events (1.019533ms)
+✔ valid structured explanation maps to server facts (2.546303ms)
+✔ reject future evidence IDs and invented numerals or results (1.030614ms)
+✔ challenge permits insufficient evidence, not false certainty (0.759282ms)
+✔ missing API key returns clear error (0.608709ms)
+✔ mock Gemini integration uses server-only header and validates output (32.48024ms)
+✔ quota and malformed AI output are handled (1.085487ms)
+✔ knowledge levels request different coaching and treat the opinion as quoted data (0.557912ms)
+✔ every historical Gemini frame contains only delivery records through its cursor (16.129547ms)
+✔ unsupported numerical prose, team names, known player names and premature verdicts are rejected (2.321218ms)
+✔ qualified support may identify a gap without inventing opposing evidence (1.014654ms)
+✔ the structured provider contract restricts citations to this frame (2.32785ms)
+✔ interrupted, blocked and truncated provider responses never become interpretations (2.193567ms)
+✔ replay starts at 14 overs or full chase start (4.520667ms)
+✔ historical over checkpoints (1.055ms)
+✔ final result, null terminal rate (0.156575ms)
+✔ wides and no-balls add runs but not legal deliveries (0.500805ms)
+✔ historical wides do not consume balls (0.314253ms)
+✔ every delivery has consistent totals and unique IDs (0.252556ms)
+✔ clamping and rewind are deterministic (1.047466ms)
+✔ all evidence, moments and graphs respect replay cursor (12.049897ms)
+✔ knowledge levels generate different factual summaries (0.854281ms)
+✔ retired hurt leaves wickets intact and a non-striker run-out counts (0.569935ms)
+✔ HTTP endpoint validates requests and degrades without credentials (70.367879ms)
+✔ same-origin API returns canonical evidence and enforces the per-client window (44.482647ms)
+✔ local and deployed Gemini configuration normalizes blank and resource-style settings (1.003122ms)
+✔ manual and AI takes retain their own original claim, evidence and revision (10.814547ms)
+✔ saved data rejects corrupted scores or future evidence and gates later events (0.828663ms)
+✔ learning suggestions reflect level and only previously explored concepts (0.584101ms)
+✔ opening featured over explains its actual rate change and boundary count (2.51836ms)
+✔ featured selection respects rewind, wickets and the closing result (14.065647ms)
+✔ over breakdown uses only revealed records and reconciles runs, wickets and legal balls (5.989837ms)
+✔ finishing an over includes wides, advances at boundaries and stops at the end (0.558313ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1378.052675
+
+journey
+1280px: replay, explanation, evidence, saved revision, later reflection, rewind, persistence, learning, deletion, navigation and layout passed.
+375px: replay, explanation, evidence, saved revision, later reflection, rewind, persistence, learning, deletion, navigation and layout passed.
+320px: replay, explanation, evidence, saved revision, later reflection, rewind, persistence, learning, deletion, navigation and layout passed.
+
+quick_call
+Passed one-tap call, optional reasoning, provider failure and retry, saved AI assessment, automatic comparison and persisted reflection.
+
+ai_response
+Passed mocked AI review, keep/save, assessment retrieval and stale-response isolation.
+
+axe
+1280 []
+375 []
+320 []
+
+access-states
+320 Rotate the strike []
+320 Watch the next delivery → []
+320 Revise my view []
+1280 Rotate the strike []
+1280 Watch the next delivery → []
+1280 Revise my view []

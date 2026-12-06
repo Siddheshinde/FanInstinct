@@ -1,0 +1,108 @@
+FanInstinct | Dream11 submission guide
+
+WHAT YOU WILL SUBMIT
+
+1. The public HTTPS address of your production app on Vercel.
+2. The text in Dream11-note.txt (within the 200-word limit).
+
+The project ZIP is your source code. The private ChatGPT preview is for you to review. The evaluator needs the Vercel address that opens while signed out. Your GitHub repository can stay private.
+
+The supplied assignment brief lists 7 December 2026 at 1:17 PM IST as the deadline. Confirm the time and fields on your invitation. The form link supplied in the handoff is https://forms.gle/s3dxPxAd8Jw7w3an7
+
+
+1 | EXTRACT AND CHECK THE APP
+
+Install Node.js 24.x (https://nodejs.org/) and Git (https://git-scm.com/downloads). Unzip FanInstinct.zip. Open a terminal in the inner faninstinct folder, where package.json and vercel.json are visible. In VS Code you can open that folder and select Terminal > New Terminal.
+
+Run these commands one at a time:
+
+    node -v
+    npm ci
+    npm run verify:data
+    npm test
+    npm run build
+
+Look for Node v24.x, 39 verified deliveries, 34 passing tests and a completed Vite build.
+
+
+2 | CONNECT YOUR GEMINI KEY
+
+Sign in to Google AI Studio, create or select a project, and create an API key here:
+https://aistudio.google.com/apikey
+
+Copy .env.example to a new file named .env in the same folder. Use ONE command for your system:
+
+    Windows PowerShell:  Copy-Item .env.example .env
+    macOS or Linux:      cp .env.example .env
+
+Open .env in your editor. Paste your key after GEMINI_API_KEY=. Set GEMINI_MODEL to a Gemini model enabled for your account that supports generateContent and structured JSON output. The package defaults to gemini-2.5-flash. If your project no longer offers that model, use one available to you.
+
+Save .env and run:
+
+    npm run check:gemini
+
+This makes two real requests on your Google quota. Expect a match explanation with cited facts and an opinion assessment that identifies missing information. Read both responses. A quota error calls for checking the Google project's quota; an invalid key or unavailable model calls for checking the key and model in .env.
+
+The key belongs only in your local .env and Vercel's server environment settings. Keep it out of chat, screenshots, GitHub, VITE_ variables and the submission form.
+
+
+3 | PUSH THE PROJECT TO GITHUB
+
+At https://github.com/new create an empty repository named faninstinct. Private is fine. For this fresh-project workflow, leave GitHub's README, .gitignore and license options unchecked.
+
+In the extracted faninstinct folder, run:
+
+    git init -b main
+    git check-ignore .env
+    git add .
+    git diff --cached --name-only
+
+The ignore check should print .env. The staged list should include .env.example, package.json, package-lock.json, api/analyze.js and vercel.json. If the list contains .env or a real key, stop and remove it from staging before committing.
+
+    git commit -m "Prepare FanInstinct for Dream11 submission"
+
+Copy the HTTPS repository address from your GitHub page. Replace YOUR-USERNAME below with your actual username, then run:
+
+    git remote add origin https://github.com/YOUR-USERNAME/faninstinct.git
+    git push -u origin main
+
+Sign in if Git asks. If you already use a repository for this project, use its existing remote and branch. You can check them with git remote -v and git branch --show-current.
+
+
+4 | DEPLOY ON VERCEL
+
+Sign in at https://vercel.com/new with your GitHub account. Import the faninstinct repository. Grant Vercel access to that repository if it is private.
+
+Use these project settings:
+
+    Root directory       Folder containing package.json (normally ./)
+    Framework preset     Vite
+    Node.js version      24.x
+    Install command      npm ci
+    Build command        npm run build
+    Output directory     dist
+
+Under Environment Variables, add GEMINI_API_KEY with your real key and GEMINI_MODEL with the same model you verified locally. Apply both to Production. If you also want to test preview deployments, select Preview as well.
+
+Click Deploy. When the build is Ready, open the project's Production domain and copy its HTTPS address. If you add or change environment variables after deploying, redeploy Production so the new deployment receives them.
+
+
+5 | TEST THE EXACT LINK THE EVALUATOR WILL SEE
+
+Use a private/incognito window where you are signed out of Vercel.
+
+[ ] Open the production URL. It should open the historical replay at 30 runs from 30 balls. If it asks for a Vercel login, check that you copied the Production domain, then review Settings > Deployment Protection for that domain.
+[ ] Choose Attack or Rotate the strike, ask Gemini about your call, and watch the next delivery. Check that the comparison appears and a later reflection survives refresh.
+[ ] Select Explain this moment > Ask for another explanation. Wait for a Gemini analysis and open a cited fact.
+[ ] Select Add my take. Type “That expensive over decided the chase.” Select Get feedback. Check that the response discusses the evidence and what is unknown. If Get feedback is missing, check the Production variables and redeploy. “Review match facts” is the separate self-guided option.
+[ ] Keep or revise the take, save it, select Watch the next ball, then Revisit your take. Refresh and reopen My Takes. Your saved opinion should still be there in this browser.
+[ ] Open the same URL on your phone. Your phone starts its own private journal.
+
+The automated tests and local Vercel build passed in the handoff. Live provider quality, your account quota and public access need the checks above.
+
+
+6 | SUBMIT
+
+Paste the tested Production URL into the assignment's artifact/link field. Paste the contents of Dream11-note.txt into the explanation field. Read the note once and make sure it reflects the version you deployed. Submit the form yourself and keep its confirmation.
+
+Before submission, ask a casual fan and a regular viewer to make a call and find it after the next delivery on their phones. Watch without prompting. Record what each tried and where they paused.

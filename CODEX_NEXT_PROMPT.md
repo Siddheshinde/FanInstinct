@@ -1,0 +1,9 @@
+# Copy this into Codex after extracting the ZIP
+
+Continue the existing FanInstinct repository. Read AGENTS.md, PRODUCT_CONTEXT.md, README.md and TEST_REPORT.md first. This is my Dream11 internship assignment, deadline December 7, 2026, 1:17 PM IST. Do not restart or redesign from scratch. I want a polished, reliable, publicly deployable product, with the strongest user problem and original evidence-based Opinion Evolution loop.
+
+First audit Phase 1/2: install npm dependencies, run npm test and npm run build, fix errors, verify the actual Cricsheet data against match 1415755 (use the importer if original data is accessible), run local frontend/API, and check every control in desktop/mobile browsers. Use my Gemini API key only from environment variables; ask me to configure it if missing. Validate real model output and keep the factual fallback visible. Make sure no future delivery is provided to AI and no unsupported statistics are displayed.
+
+Next implement Phase 3: after Challenge My Take, allow the fan to keep or revise their original opinion with a frozen match evidence snapshot, save original/revised opinions to local storage, and provide a meaningful reflection without rewarding agreement with AI. Add a working My Takes page. Implement contextual learning history, and only if time permits add Blind Decision challenges and both teams' perspectives. Do not invent tactical details. Keep the UI premium and mobile responsive, with a concise 90-second core journey. Do not introduce unrelated features.
+
+Finally test the full workflow, fix bugs, verify production build and Vercel API bundling, prepare exact deployment steps, README, 90-second demo flow and a <=200-word submission note. Report actual test results and unresolved issues. Do not fabricate user research, real API success or deployment. Give me the complete updated project.

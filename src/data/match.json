@@ -1,0 +1,553 @@
+{
+  "id": "1415755",
+  "title": "ICC Men's T20 World Cup · Final",
+  "date": "2024-06-29",
+  "venue": "Kensington Oval, Bridgetown, Barbados",
+  "batting": "South Africa",
+  "defending": "India",
+  "firstInnings": {
+    "runs": 176,
+    "wickets": 7,
+    "balls": 120
+  },
+  "target": 177,
+  "totalBalls": 120,
+  "ballsPerOver": 6,
+  "start": {
+    "runs": 123,
+    "wickets": 4,
+    "balls": 84
+  },
+  "deliveries": [
+    {
+      "id": "2-14-1",
+      "over": 14,
+      "batter": "H Klaasen",
+      "bowler": "AR Patel",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+      }
+    },
+    {
+      "id": "2-14-2",
+      "over": 14,
+      "batter": "H Klaasen",
+      "bowler": "AR Patel",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+      },
+      "extras": {
+        "wides": 1
+      }
+    },
+    {
+      "id": "2-14-3",
+      "over": 14,
+      "batter": "H Klaasen",
+      "bowler": "AR Patel",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+      },
+      "extras": {
+        "wides": 1
+      }
+    },
+    {
+      "id": "2-14-4",
+      "over": 14,
+      "batter": "H Klaasen",
+      "bowler": "AR Patel",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-14-5",
+      "over": 14,
+      "batter": "H Klaasen",
+      "bowler": "AR Patel",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+      }
+    },
+    {
+      "id": "2-14-6",
+      "over": 14,
+      "batter": "H Klaasen",
+      "bowler": "AR Patel",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 6,
+        "extras": 0,
+        "total": 6
+      }
+    },
+    {
+      "id": "2-14-7",
+      "over": 14,
+      "batter": "H Klaasen",
+      "bowler": "AR Patel",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+      }
+    },
+    {
+      "id": "2-14-8",
+      "over": 14,
+      "batter": "H Klaasen",
+      "bowler": "AR Patel",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+      }
+    },
+    {
+      "id": "2-15-1",
+      "over": 15,
+      "batter": "DA Miller",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "H Klaasen",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "2-15-2",
+      "over": 15,
+      "batter": "H Klaasen",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+      }
+    },
+    {
+      "id": "2-15-3",
+      "over": 15,
+      "batter": "H Klaasen",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-15-4",
+      "over": 15,
+      "batter": "H Klaasen",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-15-5",
+      "over": 15,
+      "batter": "H Klaasen",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "2-15-6",
+      "over": 15,
+      "batter": "DA Miller",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "H Klaasen",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-16-1",
+      "over": 16,
+      "batter": "H Klaasen",
+      "bowler": "HH Pandya",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      },
+      "wickets": [
+        {
+          "player_out": "H Klaasen",
+          "fielders": [
+            {
+              "name": "RR Pant"
+            }
+          ],
+          "kind": "caught"
+        }
+      ]
+    },
+    {
+      "id": "2-16-2",
+      "over": 16,
+      "batter": "M Jansen",
+      "bowler": "HH Pandya",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-16-3",
+      "over": 16,
+      "batter": "M Jansen",
+      "bowler": "HH Pandya",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "2-16-4",
+      "over": 16,
+      "batter": "DA Miller",
+      "bowler": "HH Pandya",
+      "nonStriker": "M Jansen",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "2-16-5",
+      "over": 16,
+      "batter": "M Jansen",
+      "bowler": "HH Pandya",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "2-16-6",
+      "over": 16,
+      "batter": "DA Miller",
+      "bowler": "HH Pandya",
+      "nonStriker": "M Jansen",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "2-17-1",
+      "over": 17,
+      "batter": "DA Miller",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "M Jansen",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-17-2",
+      "over": 17,
+      "batter": "DA Miller",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "M Jansen",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-17-3",
+      "over": 17,
+      "batter": "DA Miller",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "M Jansen",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "2-17-4",
+      "over": 17,
+      "batter": "M Jansen",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      },
+      "wickets": [
+        {
+          "player_out": "M Jansen",
+          "kind": "bowled"
+        }
+      ]
+    },
+    {
+      "id": "2-17-5",
+      "over": 17,
+      "batter": "KA Maharaj",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-17-6",
+      "over": 17,
+      "batter": "KA Maharaj",
+      "bowler": "JJ Bumrah",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "2-18-1",
+      "over": 18,
+      "batter": "KA Maharaj",
+      "bowler": "Arshdeep Singh",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-18-2",
+      "over": 18,
+      "batter": "KA Maharaj",
+      "bowler": "Arshdeep Singh",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-18-3",
+      "over": 18,
+      "batter": "KA Maharaj",
+      "bowler": "Arshdeep Singh",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "2-18-4",
+      "over": 18,
+      "batter": "DA Miller",
+      "bowler": "Arshdeep Singh",
+      "nonStriker": "KA Maharaj",
+      "runs": {
+        "batter": 2,
+        "extras": 0,
+        "total": 2
+      }
+    },
+    {
+      "id": "2-18-5",
+      "over": 18,
+      "batter": "DA Miller",
+      "bowler": "Arshdeep Singh",
+      "nonStriker": "KA Maharaj",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    },
+    {
+      "id": "2-18-6",
+      "over": 18,
+      "batter": "KA Maharaj",
+      "bowler": "Arshdeep Singh",
+      "nonStriker": "DA Miller",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      }
+    },
+    {
+      "id": "2-19-1",
+      "over": 19,
+      "batter": "DA Miller",
+      "bowler": "HH Pandya",
+      "nonStriker": "KA Maharaj",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      },
+      "wickets": [
+        {
+          "player_out": "DA Miller",
+          "fielders": [
+            {
+              "name": "SA Yadav"
+            }
+          ],
+          "kind": "caught"
+        }
+      ]
+    },
+    {
+      "id": "2-19-2",
+      "over": 19,
+      "batter": "K Rabada",
+      "bowler": "HH Pandya",
+      "nonStriker": "KA Maharaj",
+      "runs": {
+        "batter": 4,
+        "extras": 0,
+        "total": 4
+      }
+    },
+    {
+      "id": "2-19-3",
+      "over": 19,
+      "batter": "K Rabada",
+      "bowler": "HH Pandya",
+      "nonStriker": "KA Maharaj",
+      "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+      },
+      "extras": {
+        "byes": 1
+      }
+    },
+    {
+      "id": "2-19-4",
+      "over": 19,
+      "batter": "KA Maharaj",
+      "bowler": "HH Pandya",
+      "nonStriker": "K Rabada",
+      "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+      },
+      "extras": {
+        "legbyes": 1
+      }
+    },
+    {
+      "id": "2-19-5",
+      "over": 19,
+      "batter": "K Rabada",
+      "bowler": "HH Pandya",
+      "nonStriker": "KA Maharaj",
+      "runs": {
+        "batter": 0,
+        "extras": 1,
+        "total": 1
+      },
+      "extras": {
+        "wides": 1
+      }
+    },
+    {
+      "id": "2-19-6",
+      "over": 19,
+      "batter": "K Rabada",
+      "bowler": "HH Pandya",
+      "nonStriker": "KA Maharaj",
+      "runs": {
+        "batter": 0,
+        "extras": 0,
+        "total": 0
+      },
+      "wickets": [
+        {
+          "player_out": "K Rabada",
+          "fielders": [
+            {
+              "name": "SA Yadav"
+            }
+          ],
+          "kind": "caught"
+        }
+      ]
+    },
+    {
+      "id": "2-19-7",
+      "over": 19,
+      "batter": "A Nortje",
+      "bowler": "HH Pandya",
+      "nonStriker": "KA Maharaj",
+      "runs": {
+        "batter": 1,
+        "extras": 0,
+        "total": 1
+      }
+    }
+  ],
+  "source": {
+    "url": "https://cricsheet.org/downloads/icc_mens_t20_world_cup_json.zip",
+    "snapshotUrl": "https://www.cricbuzz.com/live-cricket-scorecard/87878/rsa-vs-ind-final-icc-mens-t20-world-cup-2024",
+    "description": "Ball-by-ball data from Cricsheet record 1415755, revision 2. The replay covers overs 15–20 of South Africa’s chase.",
+    "granularity": "6-over delivery replay",
+    "sha256": "60274b49839f59ead128c31dac6ae93b61a2d3bd6750b3547a0103f2aa3803c2",
+    "license": "https://opendatacommons.org/licenses/by/1-0/"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "faninstinct",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && npm run build:api && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/*.test.ts tests/*.test.mjs",
+    "data:full": "node scripts/import-match.mjs",
+    "dev:api": "node --env-file-if-exists=.env --experimental-strip-types scripts/dev-api.mjs",
+    "typecheck": "tsc --noEmit",
+    "check:gemini": "node --env-file-if-exists=.env --experimental-strip-types scripts/check-gemini.mjs",
+    "build:api": "esbuild server/handler.mjs --bundle --platform=node --target=node24 --format=esm --outfile=api/analyze.js",
+    "verify:data": "node scripts/import-match.mjs tests/fixtures/1415755.json 14 --check"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "@vitejs/plugin-react": "4.3.4",
+    "autoprefixer": "10.4.20",
+    "esbuild": "0.25.12",
+    "postcss": "8.5.34",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.7.3",
+    "vite": "6.4.6"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

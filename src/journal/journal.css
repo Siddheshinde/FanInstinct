@@ -1,0 +1,124 @@
+.journal-page,
+.opinion-evolution,
+.opinion-evolution form,
+.journal-field,
+.journal-evidence,
+.journal-history > section,
+.journal-suggestion,
+.journal-saved,
+.journal-empty,
+.journal-card,
+.journal-later {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.journal-page {
+  gap: 22px;
+  overflow-wrap: anywhere;
+}
+.journal-page header p {
+  color: var(--muted);
+  margin-top: 8px;
+}
+.journal-card,
+.journal-empty,
+.journal-page article,
+.journal-suggestion,
+.journal-history > section,
+.journal-saved,
+.opinion-evolution {
+  padding: clamp(15px, 3vw, 30px);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.journal-columns,
+.journal-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.journal-links,
+.journal-choices,
+.journal-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.journal-choices label,
+.journal-quote,
+.journal-compare blockquote,
+.journal-citation {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--soft);
+}
+.journal-choices label {
+  cursor: pointer;
+  display: flex;
+  gap: 8px;
+}
+.journal-choices .chosen {
+  border-color: var(--accent);
+}
+.journal-field select {
+  min-width: 0;
+  width: 100%;
+}
+.journal-citation,
+.journal-quote,
+.journal-later {
+  margin: 10px 0;
+}
+.journal-history .subtle {
+  display: grid;
+  text-align: left;
+}
+.journal-concept {
+  display: block;
+}
+.journal-text-button {
+  color: var(--muted);
+  background: transparent;
+  text-decoration: underline;
+  padding: 8px;
+}
+.journal-page details p {
+  margin-top: 10px;
+}
+@media (max-width: 650px) {
+  .journal-columns,
+  .journal-compare {
+    grid-template-columns: 1fr;
+  }
+}
+.journal-entry,
+.journal-comparison blockquote {
+  display: grid;
+  gap: 12px;
+}
+.journal-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.journal-choice {
+  background: var(--wash);
+  color: var(--accent);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+}
+.journal-comparison blockquote {
+  align-content: start;
+  padding: 16px;
+  background: var(--soft);
+  border-radius: 10px;
+}
+.journal-reason {
+  color: var(--ink);
+}

@@ -1,0 +1,1 @@
+module.exports={content:['./index.html','./src/**/*.{ts,tsx}'],theme:{extend:{colors:{ink:'var(--ink)',panel:'var(--panel)',accent:'var(--accent)'},fontFamily:{sans:['Inter','Segoe UI','sans-serif']}}},plugins:[]};
