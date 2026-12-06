@@ -1,0 +1,236 @@
+TAP version 13
+# (node:600) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Gemini provider rejected request { status: 400, model: 'test-model' }
+# Gemini provider rejected request { status: 401, model: 'test-model' }
+# Gemini provider rejected request { status: 403, model: 'test-model' }
+# Gemini provider rejected request { status: 404, model: 'test-model' }
+# Subtest: reject invalid cursor and oversized opinion
+ok 1 - reject invalid cursor and oversized opinion
+  ---
+  duration_ms: 1.941115
+  type: 'test'
+  ...
+# Subtest: server ignores client supplied facts and future events
+ok 2 - server ignores client supplied facts and future events
+  ---
+  duration_ms: 0.991319
+  type: 'test'
+  ...
+# Subtest: valid structured explanation maps to server facts
+ok 3 - valid structured explanation maps to server facts
+  ---
+  duration_ms: 9.973167
+  type: 'test'
+  ...
+# Subtest: reject future evidence IDs and invented numerals or results
+ok 4 - reject future evidence IDs and invented numerals or results
+  ---
+  duration_ms: 1.075556
+  type: 'test'
+  ...
+# Subtest: challenge permits insufficient evidence, not false certainty
+ok 5 - challenge permits insufficient evidence, not false certainty
+  ---
+  duration_ms: 0.996276
+  type: 'test'
+  ...
+# Subtest: missing API key returns clear error
+ok 6 - missing API key returns clear error
+  ---
+  duration_ms: 0.601239
+  type: 'test'
+  ...
+# Subtest: mock Gemini integration uses server-only header and validates output
+ok 7 - mock Gemini integration uses server-only header and validates output
+  ---
+  duration_ms: 75.432617
+  type: 'test'
+  ...
+# Subtest: quota and malformed AI output are handled
+ok 8 - quota and malformed AI output are handled
+  ---
+  duration_ms: 1.073222
+  type: 'test'
+  ...
+# Subtest: knowledge levels request different coaching and treat the opinion as quoted data
+ok 9 - knowledge levels request different coaching and treat the opinion as quoted data
+  ---
+  duration_ms: 0.380686
+  type: 'test'
+  ...
+# Subtest: every historical Gemini frame contains only delivery records through its cursor
+ok 10 - every historical Gemini frame contains only delivery records through its cursor
+  ---
+  duration_ms: 12.699378
+  type: 'test'
+  ...
+# Subtest: unsupported numerical prose, team names, known player names and premature verdicts are rejected
+ok 11 - unsupported numerical prose, team names, known player names and premature verdicts are rejected
+  ---
+  duration_ms: 1.026642
+  type: 'test'
+  ...
+# Subtest: qualified support may identify a gap without inventing opposing evidence
+ok 12 - qualified support may identify a gap without inventing opposing evidence
+  ---
+  duration_ms: 0.700058
+  type: 'test'
+  ...
+# Subtest: the structured provider contract restricts citations to this frame
+ok 13 - the structured provider contract restricts citations to this frame
+  ---
+  duration_ms: 1.272463
+  type: 'test'
+  ...
+# Subtest: interrupted, blocked and truncated provider responses never become interpretations
+ok 14 - interrupted, blocked and truncated provider responses never become interpretations
+  ---
+  duration_ms: 1.096408
+  type: 'test'
+  ...
+# Subtest: provider configuration failures are actionable without exposing upstream secrets
+ok 15 - provider configuration failures are actionable without exposing upstream secrets
+  ---
+  duration_ms: 1.83937
+  type: 'test'
+  ...
+# (node:601) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: replay starts at 14 overs or full chase start
+ok 16 - replay starts at 14 overs or full chase start
+  ---
+  duration_ms: 1.205062
+  type: 'test'
+  ...
+# Subtest: historical over checkpoints
+ok 17 - historical over checkpoints
+  ---
+  duration_ms: 3.276043
+  type: 'test'
+  ...
+# Subtest: final result, null terminal rate
+ok 18 - final result, null terminal rate
+  ---
+  duration_ms: 0.119661
+  type: 'test'
+  ...
+# Subtest: wides and no-balls add runs but not legal deliveries
+ok 19 - wides and no-balls add runs but not legal deliveries
+  ---
+  duration_ms: 0.407587
+  type: 'test'
+  ...
+# Subtest: historical wides do not consume balls
+ok 20 - historical wides do not consume balls
+  ---
+  duration_ms: 0.226252
+  type: 'test'
+  ...
+# Subtest: every delivery has consistent totals and unique IDs
+ok 21 - every delivery has consistent totals and unique IDs
+  ---
+  duration_ms: 0.253564
+  type: 'test'
+  ...
+# Subtest: clamping and rewind are deterministic
+ok 22 - clamping and rewind are deterministic
+  ---
+  duration_ms: 0.679847
+  type: 'test'
+  ...
+# Subtest: all evidence, moments and graphs respect replay cursor
+ok 23 - all evidence, moments and graphs respect replay cursor
+  ---
+  duration_ms: 22.641919
+  type: 'test'
+  ...
+# Subtest: knowledge levels generate different factual summaries
+ok 24 - knowledge levels generate different factual summaries
+  ---
+  duration_ms: 0.680519
+  type: 'test'
+  ...
+# Subtest: retired hurt leaves wickets intact and a non-striker run-out counts
+ok 25 - retired hurt leaves wickets intact and a non-striker run-out counts
+  ---
+  duration_ms: 0.604864
+  type: 'test'
+  ...
+# (node:602) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: HTTP endpoint validates requests and degrades without credentials
+ok 26 - HTTP endpoint validates requests and degrades without credentials
+  ---
+  duration_ms: 61.259615
+  type: 'test'
+  ...
+# Subtest: same-origin API returns canonical evidence and enforces the per-client window
+ok 27 - same-origin API returns canonical evidence and enforces the per-client window
+  ---
+  duration_ms: 65.643298
+  type: 'test'
+  ...
+# Subtest: local and deployed Gemini configuration normalizes blank and resource-style settings
+ok 28 - local and deployed Gemini configuration normalizes blank and resource-style settings
+  ---
+  duration_ms: 0.963456
+  type: 'test'
+  ...
+# (node:633) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: manual and AI takes retain their own original claim, evidence and revision
+ok 29 - manual and AI takes retain their own original claim, evidence and revision
+  ---
+  duration_ms: 5.15349
+  type: 'test'
+  ...
+# Subtest: saved data rejects corrupted scores or future evidence and gates later events
+ok 30 - saved data rejects corrupted scores or future evidence and gates later events
+  ---
+  duration_ms: 0.336118
+  type: 'test'
+  ...
+# Subtest: learning suggestions reflect level and only previously explored concepts
+ok 31 - learning suggestions reflect level and only previously explored concepts
+  ---
+  duration_ms: 0.382217
+  type: 'test'
+  ...
+# (node:644) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: opening featured over explains its actual rate change and boundary count
+ok 32 - opening featured over explains its actual rate change and boundary count
+  ---
+  duration_ms: 4.403247
+  type: 'test'
+  ...
+# Subtest: featured selection respects rewind, wickets and the closing result
+ok 33 - featured selection respects rewind, wickets and the closing result
+  ---
+  duration_ms: 8.712522
+  type: 'test'
+  ...
+# (node:655) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: over breakdown uses only revealed records and reconciles runs, wickets and legal balls
+ok 34 - over breakdown uses only revealed records and reconciles runs, wickets and legal balls
+  ---
+  duration_ms: 5.282886
+  type: 'test'
+  ...
+# Subtest: finishing an over includes wides, advances at boundaries and stops at the end
+ok 35 - finishing an over includes wides, advances at boundaries and stops at the end
+  ---
+  duration_ms: 0.507447
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 620.98955

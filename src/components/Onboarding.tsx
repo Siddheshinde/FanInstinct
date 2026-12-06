@@ -85,14 +85,14 @@ export function Onboarding({ initial, returning, onSave, onCancel }: Props) {
             <img src="/favicon.svg" width="22" height="22" alt="" /> FanInstinct
           </span>
           <h1 id="onboard-title" ref={title} tabIndex={-1}>
-            {returning ? "Match preferences" : "Make the replay yours."}
+            {returning ? "Match preferences" : "Choose your match preferences"}
           </h1>
           <p>
             Choose how much cricket context you want as you follow the chase.
           </p>
         </div>
         <fieldset className="level-choices">
-          <legend>How do you watch cricket?</legend>
+          <legend>What is your cricket experience level?</legend>
           {levels.map((level) => (
             <label
               className={"level" + (draft.level === level.id ? " chosen" : "")}

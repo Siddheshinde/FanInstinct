@@ -907,6 +907,13 @@ async function analyze(match, request, config) {
       }
     );
     if (!response.ok) {
+      if (response.status === 400 || response.status === 401 || response.status === 403 || response.status === 404) {
+        // Never return upstream messages: they may include credentials or request details.
+        console.warn('Gemini provider rejected request', { status: response.status, model: config.model });
+        if (response.status === 401 || response.status === 403) throw new ApiError(502, 'Gemini credentials or project permissions were rejected. Check the API key in Vercel.');
+        if (response.status === 404) throw new ApiError(502, 'The configured Gemini model is unavailable. Check GEMINI_MODEL in Vercel.');
+        throw new ApiError(502, 'Gemini rejected the request. Check the API key, model and server logs.');
+      }
       if (response.status === 429) throw new ApiError(429, "Gemini quota reached. Review the match facts or try later.");
       if (response.status === 503 || response.status === 504) throw new ApiError(503, "Gemini is temporarily unavailable. You can still review the match facts.");
       throw new ApiError(502, "Gemini could not process the request. Check the server\u2019s model and API configuration.");

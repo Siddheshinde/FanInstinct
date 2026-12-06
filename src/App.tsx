@@ -73,9 +73,10 @@ function RuleCards({
 }
 function App() {
   const [prefs, setPrefs] = useState<Preferences | null>(readPreferences),
-    [onboarding, setOnboarding] = useState(false),
+    [onboarding, setOnboarding] = useState(true),
     [tab, setTab] = useState<Tab>("match");
 
+  const [setupComplete, setSetupComplete] = useState(false);
   const level = prefs?.level ?? "beginner";
   const journal = useJournal(match);
   const [manual, setManual] = useState(false),
@@ -230,10 +231,11 @@ function App() {
       {onboarding && (
         <Onboarding
           initial={prefs ?? { level: "beginner", team: "Neutral" }}
-          returning={true}
+          returning={setupComplete}
           onSave={(p) => {
             savePreferences(p);
             setPrefs(p);
+            setSetupComplete(true);
             setOnboarding(false);
           }}
           onCancel={() => setOnboarding(false)}
@@ -913,8 +915,7 @@ function App() {
                 )}
                 {error && (
                   <div className="notice error" role="alert">
-                    Feedback is unavailable right now. Your match facts are
-                    still here.
+                    {error} Your match facts are still here.
                     {panel === "explain" && (
                       <>
                         <button

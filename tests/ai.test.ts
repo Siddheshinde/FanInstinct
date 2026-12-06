@@ -88,3 +88,9 @@ test('interrupted, blocked and truncated provider responses never become interpr
     return truncated();
   } }), (error: unknown) => error instanceof ApiError && error.status === 504);
 });
+
+test('provider configuration failures are actionable without exposing upstream secrets', async () => {
+  for (const [status, expected] of [[400, /rejected the request/], [401, /credentials/], [403, /permissions/], [404, /model is unavailable/]] as const) {
+    await assert.rejects(analyze(m, r, { key: 'private-key', model: 'test-model', fetcher: async () => new Response('private-key', { status }) }), (error: unknown) => error instanceof ApiError && error.status === 502 && expected.test(error.message) && !error.message.includes('private-key'));
+  }
+});

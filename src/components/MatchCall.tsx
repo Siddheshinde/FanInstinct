@@ -74,10 +74,10 @@ export function MatchCall({
       );
       if (!request.signal.aborted && result.action === "challenge")
         journal.attachAnalysis(take.id, result);
-    } catch {
+    } catch (err) {
       if (!request.signal.aborted || request.signal.reason === "timeout")
         setError(
-          "Feedback is unavailable. You can retry or keep following the replay.",
+          request.signal.reason === "timeout" ? "Gemini timed out. Please retry." : err instanceof Error ? err.message : "Feedback is unavailable. You can retry or keep following the replay.",
         );
     } finally {
       window.clearTimeout(timer);
